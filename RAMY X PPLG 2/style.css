@@ -1,0 +1,54 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+.navbar{
+    border: 5px 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar .kiri, .navbar .kanan, .kanan div, .kiri div{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: small;
+}
+
+.navbar .kiri,.kanan{
+    display: flex;
+    align-items: center;
+}
+
+.navbar .kanan img{
+    display: flex;
+    align-items: center;
+}
+
+.kanan button{
+    background-color: green;
+    padding: 5px 15px;
+    border-radius: 10px;
+}
+
+.navbar .kiri a{
+    text-decoration: none;
+    color: black;
+    font-size: medium;
+    padding: 0.3rem;
+}
+
+.navbar .kanan a{
+    color: black;
+    text-decoration: none;
+    font-size: medium;
+}
+
+input{
+    padding: 7px;
+    border-radius: 99px;
+    border: 1px solid black;
+}
